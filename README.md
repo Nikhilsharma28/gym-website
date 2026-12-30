@@ -1,4 +1,4 @@
-![GymLife Hero Section] (gymlife.png)
+![GymLife Hero Section](https://raw.githubusercontent.com/Nikhilsharma28/gym-website/main/gymlife.png)
 # GymLife – Fitness & Gym Website
 
 A modern and responsive gym website built using HTML, CSS and JavaScript.
