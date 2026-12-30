@@ -1,3 +1,4 @@
+![GymLife Hero Section](![GymLife Hero Section](gymlife-hero.png))
 # GymLife – Fitness & Gym Website
 
 A modern and responsive gym website built using HTML, CSS and JavaScript.
